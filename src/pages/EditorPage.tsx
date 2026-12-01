@@ -9,6 +9,8 @@ import { PostDetailsSidebar } from '../components/editor/PostDetailsSidebar';
 import { PostPreviewModal } from '../components/editor/PostPreviewModal';
 import { useCms } from '../context/CmsContext';
 import type { EditorJSData, PostItem } from '../types/cms';
+import '../styles/cms.css';
+import '../styles/editor.css';
 
 export const EditorPage: React.FC = () => {
   const { data, loading, updateData, setSaveStatus: setGlobalSaveStatus } = useCms();

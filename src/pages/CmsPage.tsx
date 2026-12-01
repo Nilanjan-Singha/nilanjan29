@@ -10,6 +10,7 @@ import { FullPreviewModal } from '../components/cms/FullPreviewModal';
 import { useCms } from '../context/CmsContext';
 import type { CmsData, PostItem } from '../types/cms';
 import { buildPreviewHtml } from '../utils/cmsHelpers';
+import '../styles/cms.css';
 
 function triggerDownload(filename: string, content: string, mimeType: string) {
   const blob = new Blob([content], { type: mimeType });

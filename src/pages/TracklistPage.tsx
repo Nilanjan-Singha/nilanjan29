@@ -4,6 +4,7 @@ import { TrackCard, type TrackItem } from '../components/tracklist/TrackCard';
 import { useCms } from '../context/CmsContext';
 import { TRACKLIST_STATUSES } from '../data/staticData';
 import type { TracklistStatus } from '../types/cms';
+import '../styles/tracklist.css';
 
 export const TracklistPage: React.FC = () => {
   const { data, loading } = useCms();
